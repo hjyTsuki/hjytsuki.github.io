@@ -15,6 +15,22 @@
     "thumbnail": "cve-factory-thumb.webp"
   },
   {
+    "slug": "work-agents",
+    "source_url": "https://arxiv.org/pdf/2610.35845",
+    "source_file_sha256": "55158b04513f0b3979bc51a134b5813178a07e5cdd028288e32de8ba5cd0c85c",
+    "source_page": 6,
+    "crop_pdf_points": [
+      74.0,
+      103.0,
+      537.0,
+      312.0
+    ],
+    "caption": "Figure 1: A system view of work agents",
+    "image": "work-agents.webp",
+    "thumbnail": "work-agents-thumb.webp",
+    "retrieved_on": "2026-11-04"
+  },
+  {
     "slug": "wrongselect",
     "source_url": "https://arxiv.org/pdf/2510.08720",
     "source_file_sha256": "0cc2879fa8bd292e6a5624341c4c54a49800d55addd82fa9a90d680ad94f69e3",

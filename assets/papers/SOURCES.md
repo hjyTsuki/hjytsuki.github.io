@@ -5,6 +5,7 @@ Figures were downloaded from the papers or their official author repositories on
 | Asset | Figure | Source |
 | --- | --- | --- |
 | `cve-factory.webp` | Figure 2: Overview of CVE-Factory (PDF page 3) | [Source](https://arxiv.org/pdf/2602.03012) |
+| `work-agents.webp` | Figure 1: A system view of work agents (PDF page 6; added 2026-11-04) | [Source](https://arxiv.org/pdf/2610.35845) |
 | `wrongselect.webp` | Figure 1: Comparison of test-case evaluation frameworks (PDF page 2) | [Source](https://arxiv.org/pdf/2510.08720) |
 | `envace.webp` | Figure 1: Real environment, external simulator, and world rehearsal (official repository) | [Source](https://raw.githubusercontent.com/Within-yao/EnvACE/main/assets/envace_framework.png) |
 | `mldebugging.webp` | Figure 2: Dataset construction pipeline (official repository) | [Source](https://raw.githubusercontent.com/hjyTsuki/MLDebugging/main/assets/pipeline.png) |
