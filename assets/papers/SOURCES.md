@@ -13,6 +13,5 @@ Figures were downloaded from the papers or their official author repositories on
 | `beyond-shadows.webp` | Figure 3: Qualitative facial shadow removal comparison (PDF page 4) | [Source](https://arxiv.org/pdf/2601.19309) |
 | `cytospm.webp` | Figure 3: Overview of CytoSPM (PDF page 4) | [Source](https://arxiv.org/pdf/2609.31314) |
 
-SCOPE and MMRefineBench have no publicly discoverable figures at the time of this update and are displayed as text entries. Their titles and submission status come from the supplied resume.
 
 Full crop coordinates and source checksums are recorded in `sources.json`. Figures remain attributable to the respective papers and authors.
