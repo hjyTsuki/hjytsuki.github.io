@@ -25,4 +25,4 @@ Open <http://localhost:8000>. The site uses static HTML, CSS, and a small JavaSc
 
 When updating the CV, replace `pdf/resume-zh.pdf` and check the corresponding page text. For new figures, record the paper or official repository URL in the figure source records.
 
-Layout reference: [Long Ling’s academic homepage](https://long-ling.com/) ([repository](https://github.com/LucyLing24/longling)). The static implementation, profile illustration, and teal styling are authored for this homepage.
+Layout reference: [Long Ling’s academic homepage](https://long-ling.com/) ([repository](https://github.com/LucyLing24/longling)). The static implementation and teal styling are authored for this homepage. The profile photo comes from Jinyang Huang’s Google Scholar page; provenance is recorded in `assets/profile-source.json`.
