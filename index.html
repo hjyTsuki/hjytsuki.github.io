@@ -12,60 +12,197 @@
   <meta property="og:description" content="Code agents. Richer environments. Better learning. Research, publications, and experience.">
   <meta property="og:url" content="https://hjytsuki.github.io/">
   <link rel="canonical" href="https://hjytsuki.github.io/">
-  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=20261026-en">
-  <link rel="stylesheet" href="stylesheet.css?v=20261026-times">
-  <script src="site.js?v=20261026-en" defer></script>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=20261207-teal">
+  <link rel="stylesheet" href="stylesheet.css?v=20261207-teal">
+  <script src="site.js?v=20261207-teal" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header wrap">
-    <a class="wordmark" href="#about" aria-label="Jinyang Huang, home">jh<span>.</span></a>
-    <nav aria-label="Main navigation">
-      <a href="#about">About</a>
-      <a href="#publications">Research</a>
-      <a href="#experience">Experience</a>
-      <a href="#education">Education</a>
-    </nav>
-    <a class="header-cv" href="pdf/resume-zh.pdf?v=20261105" download="Jinyang-Huang-CV-Chinese.pdf" aria-label="Download CV in Chinese">CV <span aria-hidden="true">↗</span></a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="#about" aria-label="Jinyang Huang, home"><span class="brand-mark" aria-hidden="true">✦</span> Jinyang Huang</a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-controls="main-navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav id="main-navigation" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#news">News</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#education">Education</a>
+      </nav>
+    </div>
   </header>
 
-  <main id="main" class="wrap">
-    <section class="hero" id="about" aria-labelledby="name">
-      <div class="hero-identity">
-        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Master's student · Central South University</p>
-        <h1 id="name"><span>Jinyang</span><span>Huang<span class="name-dot">.</span></span></h1>
-        <p class="hero-tagline">Code agents. Richer environments.<br>Better learning.</p>
+  <div class="main-layout">
+    <aside class="profile-sidebar" aria-label="Personal profile">
+      <div class="profile-portrait" aria-label="JH monogram">
+        <svg viewBox="0 0 260 256" role="img" aria-label="JH monogram in muted teal">
+          <defs><linearGradient id="portrait-bg" x2="1" y2="1"><stop stop-color="#edf5f1"/><stop offset="1" stop-color="#dbeae3"/></linearGradient></defs>
+          <rect x="16" y="8" width="228" height="238" rx="104" fill="url(#portrait-bg)"/>
+          <path d="M29 185C81 204 211 182 236 73M38 84C85 51 180 50 229 83" fill="none" stroke="#a8c8bb" stroke-width="1.3"/>
+          <circle cx="198" cy="44" r="7" fill="#79a799"/><circle cx="47" cy="198" r="5" fill="#a1c4b6"/>
+          <text x="130" y="159" text-anchor="middle" font-family="Georgia,serif" font-size="93" letter-spacing="-6" fill="#3b7569">JH</text>
+          <path d="M209 189v19m-9.5-9.5h19" stroke="#668f7d" stroke-width="1.5"/>
+          <path d="M35 43v12m-6-6h12" stroke="#94b7a8" stroke-width="1.3"/>
+        </svg>
       </div>
-      <div class="hero-intro">
-        <p class="intro-lead">I study how to make code agents more capable through <em>better tasks, richer environments,</em> and post-training.</p>
-        <p class="intro-bio">I'm a master's student at <a href="https://www.csu.edu.cn/" target="_blank" rel="noopener noreferrer">Central South University</a> and an applied algorithm intern at <a href="https://www.bytedance.com/" target="_blank" rel="noopener noreferrer">ByteDance</a>. I received my bachelor's degree from Hunan Normal University in 2025.</p>
-        <div class="interest-tags" id="research" aria-label="Research interests">
-          <span>Code Agent</span><span>Environment Scaling</span><span>Post-training</span>
-        </div>
-        <div class="contact-links" aria-label="Contact and profiles">
-          <a class="button-primary" href="mailto:hjy.tsuki@gmail.com">Email me <span aria-hidden="true">↗</span></a>
-          <a href="https://scholar.google.com/citations?user=Oqn8PEsAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener noreferrer">Google Scholar <span aria-hidden="true">↗</span></a>
-          <a href="https://github.com/hjyTsuki" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-        </div>
+      <h1>Jinyang Huang <span lang="zh-CN">黄金阳</span></h1>
+      <p class="profile-position">Master’s Student @ CSU</p>
+      <div class="profile-interests"><p>
+<svg aria-hidden="true"   class="lucide lucide-code-xml"
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m18 16 4-4-4-4" />
+  <path d="m6 8-4 4 4 4" />
+  <path d="m14.5 4-5 16" />
+</svg>
+ Code Agent</p><p>
+<svg aria-hidden="true"   class="lucide lucide-boxes"
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M2.97 12.92A2 2 0 0 0 2 14.63v3.24a2 2 0 0 0 .97 1.71l3 1.8a2 2 0 0 0 2.06 0L12 19v-5.5l-5-3-4.03 2.42Z" />
+  <path d="m7 16.5-4.74-2.85" />
+  <path d="m7 16.5 5-3" />
+  <path d="M7 16.5v5.17" />
+  <path d="M12 13.5V19l3.97 2.38a2 2 0 0 0 2.06 0l3-1.8a2 2 0 0 0 .97-1.71v-3.24a2 2 0 0 0-.97-1.71L17 10.5l-5 3Z" />
+  <path d="m17 16.5-5-3" />
+  <path d="m17 16.5 4.74-2.85" />
+  <path d="M17 16.5v5.17" />
+  <path d="M7.97 4.42A2 2 0 0 0 7 6.13v4.37l5 3 5-3V6.13a2 2 0 0 0-.97-1.71l-3-1.8a2 2 0 0 0-2.06 0l-3 1.8Z" />
+  <path d="M12 8 7.26 5.15" />
+  <path d="m12 8 4.74-2.85" />
+  <path d="M12 13.5V8" />
+</svg>
+ Environment Scaling</p><p>
+<svg aria-hidden="true"   class="lucide lucide-brain"
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z" />
+  <path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z" />
+  <path d="M15 13a4.5 4.5 0 0 1-3-4 4.5 4.5 0 0 1-3 4" />
+  <path d="M17.599 6.5a3 3 0 0 0 .399-1.375" />
+  <path d="M6.003 5.125A3 3 0 0 0 6.401 6.5" />
+  <path d="M3.477 10.896a4 4 0 0 1 .585-.396" />
+  <path d="M19.938 10.5a4 4 0 0 1 .585.396" />
+  <path d="M6 18a4 4 0 0 1-1.967-.516" />
+  <path d="M19.967 17.484A4 4 0 0 1 18 18" />
+</svg>
+ Post-training</p></div>
+      <div class="profile-links">
+        <a href="mailto:hjy.tsuki@gmail.com" aria-label="Email Jinyang Huang" title="Email">
+<svg aria-hidden="true"   class="lucide lucide-send"
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z" />
+  <path d="m21.854 2.147-10.94 10.939" />
+</svg>
+</a>
+        <a href="https://github.com/hjyTsuki" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" title="GitHub">
+<svg aria-hidden="true"   class="lucide lucide-folder-git-2"
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M9 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v5" />
+  <circle cx="13" cy="12" r="2" />
+  <path d="M18 19c-2.8 0-5-2.2-5-5v8" />
+  <circle cx="20" cy="19" r="2" />
+</svg>
+</a>
+        <a href="https://scholar.google.com/citations?user=Oqn8PEsAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar profile" title="Google Scholar">
+<svg aria-hidden="true"   class="lucide lucide-graduation-cap"
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" />
+  <path d="M22 10v6" />
+  <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" />
+</svg>
+</a>
       </div>
-    </section>
+      <a class="profile-cv" href="pdf/resume-zh.pdf?v=20261105" download="Jinyang-Huang-CV-Chinese.pdf">Curriculum Vitae
+<svg aria-hidden="true"   class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg>
+</a>
+      <p class="profile-updated">Last updated: December 7, 2026</p>
+    </aside>
 
-    <section class="publications-section" id="publications" aria-labelledby="publications-title">
-      <div class="section-topline"><span class="eyebrow">Research</span><span class="section-number" aria-hidden="true">01 /</span></div>
-      <div class="section-heading">
-        <div>
-          <h2 id="publications-title">Research &amp; publications</h2>
-          <p>Agents, code, and learning from interaction.</p>
-        </div>
-        <div class="publication-filters" role="group" aria-label="Filter research" hidden>
-          <button type="button" data-filter="all" aria-pressed="true">All work <span>08</span></button>
-          <button type="button" data-filter="agents" aria-pressed="false">Agents &amp; systems <span>06</span></button>
-          <button type="button" data-filter="vision" aria-pressed="false">Multimodal &amp; vision <span>02</span></button>
-        </div>
-      </div>
-      <p class="sr-only" id="result-count" role="status" aria-live="polite">8 research works shown.</p>
+    <main class="right-content" id="main">
+      <section id="about" class="about-section" aria-labelledby="about-title">
+        <h2 id="about-title">About</h2>
+        <p>I’m a master’s student at <a href="https://www.csu.edu.cn/" target="_blank" rel="noopener noreferrer">Central South University</a> and an applied algorithm intern at <a href="https://www.bytedance.com/" target="_blank" rel="noopener noreferrer">ByteDance</a>. I received my bachelor’s degree from <a href="https://www.hunnu.edu.cn/" target="_blank" rel="noopener noreferrer">Hunan Normal University</a> in 2025.</p>
+        <p>My research focuses on <strong>Code Agents, Environment Scaling, and Post-training</strong>. I study how reliable evaluation, executable tasks, and richer environments can help agents learn to solve real problems.</p>
+        <div class="callout"><span class="callout-star" aria-hidden="true">✦</span> Always happy to talk about research and code agents. Feel free to <a href="mailto:hjy.tsuki@gmail.com">get in touch</a> <span aria-hidden="true">:)</span></div>
+      </section>
 
-      <div class="paper-list">
+      <section id="news" class="news-section" aria-labelledby="news-title">
+        <h2 id="news-title">News</h2>
+        <ul class="news-list">
+          <li><time datetime="2026-10-27">2026.10</time><span><a href="#work-agents">Work Agents</a> ranked <a href="https://huggingface.co/papers/date/2026-10-27" target="_blank" rel="noopener noreferrer"><strong>#1 on Hugging Face Daily Papers</strong></a> on October 27.</span></li>
+          <li><time datetime="2026-07">2026.07</time><span>Joined <strong>ByteDance</strong> as an applied algorithm intern in China Commerce &amp; Advertising.</span></li>
+        </ul>
+      </section>
+
+      <section id="publications" class="publications-section" aria-labelledby="publications-title">
+        <div class="section-heading"><h2 id="publications-title">Publications</h2><label class="filter-label" hidden>Show <select id="publication-filter" aria-label="Filter publications"><option value="all">All work (8)</option><option value="agents">Agents &amp; systems (6)</option><option value="vision">Multimodal &amp; vision (2)</option></select></label></div>
+        <p class="publication-note">Selected research · <span class="role-note">Author roles shown below</span></p>
+        <p class="sr-only" id="result-count" role="status" aria-live="polite">8 research works shown.</p>
+        <div class="paper-list">
         <article class="paper paper-featured" data-area="agents" id="cve-factory">
           <a class="paper-figure" href="assets/papers/cve-factory.webp" data-caption="CVE-Factory — Figure 2: Overview of the six-stage task construction pipeline." data-source="https://arxiv.org/pdf/2602.03012" aria-label="Enlarge the CVE-Factory pipeline figure">
             <img src="assets/papers/cve-factory-thumb.webp" width="640" height="297" alt="CVE-Factory's six-stage pipeline for constructing and validating executable vulnerability tasks." decoding="async">
@@ -79,7 +216,6 @@
             <div class="paper-links"><a href="https://arxiv.org/pdf/2602.03012" target="_blank" rel="noopener noreferrer" aria-label="CVE-Factory paper">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/livecvebench/CVE-Factory" target="_blank" rel="noopener noreferrer" aria-label="CVE-Factory code">Code <span aria-hidden="true">↗</span></a></div>
           </div>
         </article>
-
         <article class="paper paper-featured" data-area="agents" id="work-agents">
           <a class="paper-figure" href="assets/papers/work-agents.webp" data-caption="Work Agents — Figure 1: A system view connecting the model, harness, workspace, work outcomes, and verification." data-source="https://arxiv.org/pdf/2610.35845" aria-label="Enlarge the Work Agents system overview">
             <img src="assets/papers/work-agents-thumb.webp" width="640" height="289" alt="A system view of work agents: the model and harness interact with a stateful workspace to deliver verifiable outcomes." loading="lazy" decoding="async">
@@ -93,7 +229,6 @@
             <div class="paper-links"><a href="https://arxiv.org/pdf/2610.35845" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/EnjunDu/awesome-working-agent" target="_blank" rel="noopener noreferrer">Resources <span aria-hidden="true">↗</span></a><a href="https://huggingface.co/papers/date/2026-10-27" target="_blank" rel="noopener noreferrer">[Daily Paper Rank1]</a></div>
           </div>
         </article>
-
         <article class="paper" data-area="agents" id="wrongselect">
           <a class="paper-figure" href="assets/papers/wrongselect.webp" data-caption="How Many Tests Are Enough? — Figure 1: Comparing full-set evaluation with WrongSelect's compact, discriminative evaluation." data-source="https://arxiv.org/pdf/2510.08720" aria-label="Enlarge the WrongSelect evaluation figure">
             <img src="assets/papers/wrongselect-thumb.webp" width="640" height="327" alt="A comparison of naive test-case evaluation and WrongSelect's binary-matrix approach." loading="lazy" decoding="async">
@@ -107,7 +242,6 @@
             <div class="paper-links"><a href="https://arxiv.org/pdf/2510.08720" target="_blank" rel="noopener noreferrer" aria-label="How Many Tests Are Enough paper">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/hjyTsuki/TC-Bench-Evaluate" target="_blank" rel="noopener noreferrer" aria-label="How Many Tests Are Enough code">Code <span aria-hidden="true">↗</span></a></div>
           </div>
         </article>
-
         <article class="paper" data-area="agents" id="envace">
           <a class="paper-figure" href="assets/papers/envace.webp" data-caption="EnvACE — Figure 1: Real-environment rollout, external-simulator rollout, and world rehearsal." data-source="https://arxiv.org/abs/2608.06197" aria-label="Enlarge the EnvACE world rehearsal figure">
             <img src="assets/papers/envace-thumb.webp" width="640" height="330" alt="Three agent rollout paradigms, contrasting real environments and external simulators with EnvACE world rehearsal." loading="lazy" decoding="async">
@@ -121,7 +255,6 @@
             <div class="paper-links"><a href="https://arxiv.org/abs/2608.06197" target="_blank" rel="noopener noreferrer" aria-label="EnvACE paper">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/Within-yao/EnvACE" target="_blank" rel="noopener noreferrer" aria-label="EnvACE code">Code <span aria-hidden="true">↗</span></a></div>
           </div>
         </article>
-
         <article class="paper" data-area="agents" id="mldebugging">
           <a class="paper-figure" href="assets/papers/mldebugging.webp" data-caption="MLDebugging — Figure 2: The multi-library debugging dataset construction pipeline." data-source="https://arxiv.org/abs/2506.13824" aria-label="Enlarge the MLDebugging pipeline figure">
             <img src="assets/papers/mldebugging-thumb.webp" width="640" height="272" alt="MLDebugging's pipeline for constructing debugging tasks across multiple libraries." loading="lazy" decoding="async">
@@ -135,7 +268,6 @@
             <div class="paper-links"><a href="https://arxiv.org/abs/2506.13824" target="_blank" rel="noopener noreferrer" aria-label="MLDebugging paper">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/hjyTsuki/MLDebugging" target="_blank" rel="noopener noreferrer" aria-label="MLDebugging code">Code <span aria-hidden="true">↗</span></a></div>
           </div>
         </article>
-
         <article class="paper" data-area="agents" id="h3act">
           <a class="paper-figure" href="assets/papers/h3act.webp" data-caption="H3Act — Figure 2: The architecture for detecting HTTP translation anomalies." data-source="https://www.usenix.org/conference/usenixsecurity26/presentation/peng-qihang" aria-label="Enlarge the H3Act architecture figure">
             <img src="assets/papers/h3act-thumb.webp" width="640" height="207" alt="H3Act's architecture with knowledge retrieval and dual-agent fuzzing for HTTP conversion anomalies." loading="lazy" decoding="async">
@@ -149,7 +281,6 @@
             <div class="paper-links"><a href="https://www.usenix.org/conference/usenixsecurity26/presentation/peng-qihang" target="_blank" rel="noopener noreferrer" aria-label="H3Act paper">Paper <span aria-hidden="true">↗</span></a></div>
           </div>
         </article>
-
         <article class="paper" data-area="vision" id="beyond-shadows">
           <a class="paper-figure" href="assets/papers/beyond-shadows.webp" data-caption="Beyond Shadows — Figure 3: Facial shadow removal results on ASFW and UCB, with comparison methods and ground truth." data-source="https://arxiv.org/pdf/2601.19309" aria-label="Enlarge the facial shadow removal comparison">
             <img src="assets/papers/beyond-shadows-thumb.webp" width="640" height="392" alt="A qualitative comparison of facial shadow removal methods, showing inputs, predictions, and ground truth." loading="lazy" decoding="async">
@@ -163,7 +294,6 @@
             <div class="paper-links"><a href="https://arxiv.org/pdf/2601.19309" target="_blank" rel="noopener noreferrer" aria-label="Beyond Shadows paper">Paper <span aria-hidden="true">↗</span></a></div>
           </div>
         </article>
-
         <article class="paper" data-area="vision" id="cytospm">
           <a class="paper-figure" href="assets/papers/cytospm.webp" data-caption="CytoSPM — Figure 3: Class-agnostic visual extraction and class-aware structural prompt matching." data-source="https://arxiv.org/abs/2609.31314" aria-label="Enlarge the CytoSPM framework figure">
             <img src="assets/papers/cytospm-thumb.webp" width="640" height="263" alt="CytoSPM's two-stage framework for open-vocabulary cytopathology detection with structured prompts." loading="lazy" decoding="async">
@@ -177,13 +307,10 @@
             <div class="paper-links"><a href="https://arxiv.org/abs/2609.31314" target="_blank" rel="noopener noreferrer" aria-label="CytoSPM paper">Paper <span aria-hidden="true">↗</span></a></div>
           </div>
         </article>
-      </div>
+        </div>
+      </section>
 
-    </section>
-
-    <div class="background-grid">
-      <section id="experience" class="background-section" aria-labelledby="experience-title">
-        <div class="section-topline"><span class="eyebrow">Industry</span><span class="section-number" aria-hidden="true">02 /</span></div>
+      <section id="experience" class="experience-section" aria-labelledby="experience-title">
         <h2 id="experience-title">Experience</h2>
         <div class="experience-list">
           <article class="experience-item">
@@ -202,8 +329,8 @@
           </article>
         </div>
       </section>
-      <section id="education" class="background-section" aria-labelledby="education-title">
-        <div class="section-topline"><span class="eyebrow">Academic background</span><span class="section-number" aria-hidden="true">03 /</span></div>
+
+      <section id="education" class="education-section" aria-labelledby="education-title">
         <h2 id="education-title">Education</h2>
         <div class="education-list">
           <article class="education-item">
@@ -219,16 +346,9 @@
           </article>
         </div>
       </section>
-    </div>
-
-    <section class="contact-section" aria-labelledby="contact-title">
-      <div><p class="eyebrow">Let's connect</p><h2 id="contact-title">Always happy to talk <em>research.</em></h2></div>
-      <a class="contact-email" href="mailto:hjy.tsuki@gmail.com">hjy.tsuki@gmail.com <span aria-hidden="true">↗</span></a>
-    </section>
-  </main>
-
-  <footer class="site-footer wrap"><p>Jinyang Huang <span aria-hidden="true">·</span> 2026</p><a href="#about">Back to top <span aria-hidden="true">↑</span></a></footer>
-
+      <footer class="site-footer"><span>© 2026 Jinyang Huang</span><a href="#about">Back to top ↑</a></footer>
+    </main>
+  </div>
   <dialog class="figure-dialog" id="figure-dialog" aria-labelledby="figure-caption">
     <button type="button" class="dialog-close" aria-label="Close figure viewer">×</button>
     <figure><img id="figure-image" alt=""><figcaption id="figure-caption"></figcaption></figure>
