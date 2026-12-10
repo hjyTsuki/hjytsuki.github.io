@@ -2,7 +2,7 @@
 
 Personal academic website: <https://hjytsuki.github.io/>.
 
-An English homepage with a fixed profile sidebar and a muted teal palette, covering code agents, environment scaling, and post-training, with eight publicly available research works, experience, education, and a downloadable Chinese CV. Author roles, publication status, and numerical results follow the supplied resume. Additional short descriptions and figures are grounded in the respective papers.
+An English homepage with a fixed profile sidebar and a warm ivory and terracotta palette, covering code agents, environment scaling, and post-training, with eight publicly available research works, experience, education, and a downloadable Chinese CV. Author roles, publication status, and numerical results follow the supplied resume. Additional short descriptions and figures are grounded in the respective papers.
 
 ## Preview locally
 
@@ -25,4 +25,4 @@ Open <http://localhost:8000>. The site uses static HTML, CSS, and a small JavaSc
 
 When updating the CV, replace `pdf/resume-zh.pdf` and check the corresponding page text. For new figures, record the paper or official repository URL in the figure source records.
 
-Layout reference: [Long Ling’s academic homepage](https://long-ling.com/) ([repository](https://github.com/LucyLing24/longling)). The static implementation and teal styling are authored for this homepage. The profile photo comes from Jinyang Huang’s Google Scholar page; provenance is recorded in `assets/profile-source.json`.
+Layout reference: [Long Ling’s academic homepage](https://long-ling.com/) ([repository](https://github.com/LucyLing24/longling)). The static implementation and terracotta styling are authored for this homepage. The profile photo comes from Jinyang Huang’s Google Scholar page; provenance is recorded in `assets/profile-source.json`.
